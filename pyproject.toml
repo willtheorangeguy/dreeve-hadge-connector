@@ -9,7 +9,7 @@ description = "Deliver Hadge workout summaries to Dreeve's watch folder"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
-dependencies = ["requests>=2.32.5,<3", "fit-tool==0.9.16", "filelock>=3.20,<4"]
+dependencies = ["requests>=2.32.5,<3", "fit-tool==0.9.16", "filelock>=4.2.1,<5"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.3,<10", "ruff>=0.14,<1", "fitdecode>=0.11,<1"]
