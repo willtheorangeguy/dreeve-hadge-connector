@@ -21,7 +21,7 @@ Add this service under your existing `services:` and merge the state volume into
 ```yaml title="docker-compose.yml additions"
 services:
   hadge-connector:
-    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.0
+    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.1
     restart: unless-stopped
     init: true
     environment:

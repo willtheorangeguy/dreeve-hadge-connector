@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dreeve-hadge-connector"
-version = "0.1.0"
+version = "0.1.1"
 description = "Deliver Hadge workout summaries to Dreeve's watch folder"
 readme = "README.md"
 requires-python = ">=3.12"

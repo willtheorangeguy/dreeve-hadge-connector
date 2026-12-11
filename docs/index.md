@@ -14,7 +14,7 @@ Deliver Apple Health workout summaries from [Hadge](https://github.com/ashtom/ha
 
 ## Quick start
 
-Download `docker-compose.yml` and `env.example` from [release v0.1.0](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/tag/v0.1.0). Rename `env.example` to `.env`, set your Hadge data repository, read-only token, and existing Dreeve watch-folder path, then run:
+Download `docker-compose.yml` and `env.example` from [release v0.1.1](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/tag/v0.1.1). Rename `env.example` to `.env`, set your Hadge data repository, read-only token, and existing Dreeve watch-folder path, then run:
 
 ```sh
 docker compose pull

@@ -6,7 +6,7 @@ A published GitHub release triggers validation, tests, GHCR image publication, a
 
 Update `project.version` in `pyproject.toml` and the setup defaults in `.env.example`, `docker-compose.yml`, and `docker-compose.dreeve.yml`. Update pinned installation examples and the changelog for the selected release. Keep the version in the HTTP User-Agent under review when changing package versions. Commit the intended source revision before tagging.
 
-The current release is `0.1.0`. Its matching tag is `v0.1.0`. `scripts/release_metadata.py` rejects invalid or mismatched release metadata before any image can publish.
+The current release is `0.1.1`. Its matching tag is `v0.1.1`. `scripts/release_metadata.py` rejects invalid or mismatched release metadata before any image can publish.
 
 Run release-tool tests with the rest of the unit suite:
 

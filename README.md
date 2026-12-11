@@ -48,7 +48,7 @@ folder. No changes to Hadge or Dreeve are needed.
 Use Docker Compose v2 beside Dreeve **v5.6.2 or newer**, with `IMPORT_MODE=files`
 and its daemon running. Hadge must already export `workouts/YYYY.csv` to GitHub.
 
-1. Download [docker-compose.yml](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.0/docker-compose.yml) and [env.example](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.0/env.example) into a new directory. Rename `env.example` to `.env`.
+1. Download [docker-compose.yml](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.1/docker-compose.yml) and [env.example](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.1/env.example) into a new directory. Rename `env.example` to `.env`.
 2. Set `GITHUB_REPOSITORY` to your Hadge data repository and `GITHUB_TOKEN` to a fine-grained token with **Contents: Read-only** access to that repository.
 3. Set `DREEVE_WATCH_PATH` to the existing host directory Dreeve's app and daemon watch, such as `/srv/dreeve/watch`. Keep `.env` private.
 

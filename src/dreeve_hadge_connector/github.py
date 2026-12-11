@@ -33,7 +33,7 @@ class GitHub:
             "Authorization": f"Bearer {config.token()}",
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "dreeve-hadge-connector/0.1.0",
+            "User-Agent": "dreeve-hadge-connector/0.1.1",
         })
         self.base = f"{config.github_api_url}/repos/{config.repository}"
 

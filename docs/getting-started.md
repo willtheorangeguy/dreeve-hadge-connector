@@ -14,12 +14,12 @@ The published image supports Linux amd64 and arm64. Python and a source checkout
 
 ## Install
 
-Create a directory for the connector. Download [docker-compose.yml](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.0/docker-compose.yml) and [env.example](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.0/env.example) into it. Rename `env.example` to `.env`.
+Create a directory for the connector. Download [docker-compose.yml](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.1/docker-compose.yml) and [env.example](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/download/v0.1.1/env.example) into it. Rename `env.example` to `.env`.
 
 Set these values, replacing the repository, token, and path with yours. Keep the other downloaded defaults:
 
 ```dotenv title=".env"
-CONNECTOR_VERSION=0.1.0
+CONNECTOR_VERSION=0.1.1
 GITHUB_REPOSITORY=your-github-name/health
 GITHUB_TOKEN=replace-with-your-read-only-token
 GITHUB_BRANCH=
@@ -42,7 +42,7 @@ Run these commands from the directory containing the downloaded files.
     docker compose pull
     ```
 
-    Compose pulls `ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.0`.
+    Compose pulls `ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.1`.
 
 2. Check credentials, the source listing, and basic watch-folder access:
 

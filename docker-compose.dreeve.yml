@@ -1,7 +1,7 @@
 # Merge with your existing Dreeve Compose file, or copy the service and volume into it.
 services:
   hadge-connector:
-    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:${CONNECTOR_VERSION:-0.1.0}
+    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:${CONNECTOR_VERSION:-0.1.1}
     restart: unless-stopped
     init: true
     environment:

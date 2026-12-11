@@ -20,7 +20,7 @@ The unit suite runs on Windows and Linux with Python 3.12. The Docker image uses
 
 === "Release Docker"
 
-    Download `docker-compose.yml` and `env.example` from [v0.1.0](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/tag/v0.1.0). Rename `env.example` to `.env`, configure credentials and `DREEVE_WATCH_PATH`, then run:
+    Download `docker-compose.yml` and `env.example` from [v0.1.1](https://github.com/willtheorangeguy/dreeve-hadge-connector/releases/tag/v0.1.1). Rename `env.example` to `.env`, configure credentials and `DREEVE_WATCH_PATH`, then run:
 
     ```sh
     docker compose pull

@@ -30,7 +30,7 @@ The configured API receives the bearer token. GitHub Enterprise is not supported
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `CONNECTOR_VERSION` | image tag | `0.1.0` in checkout | Published image version, for example `0.1.0`. Release downloads select the matching version. |
+| `CONNECTOR_VERSION` | image tag | `0.1.1` in checkout | Published image version, for example `0.1.1`. Release downloads select the matching version. |
 | `DREEVE_WATCH_PATH` | host path | Required standalone; `./watch` in Dreeve overlay | Existing Dreeve watch directory, for example `/srv/dreeve/watch` or `C:/Users/you/dreeve/watch`. |
 
 These two values configure Compose; the connector does not read them. Supplied files fix `WATCH_DIR=/watch` and `STATE_DIR=/state` inside the container. Bind mounts use `create_host_path: false` so a mistyped source path fails instead of creating an empty directory.
@@ -40,7 +40,7 @@ These two values configure Compose; the connector does not read them. Supplied f
 ### Environment token
 
 ```dotenv title=".env"
-CONNECTOR_VERSION=0.1.0
+CONNECTOR_VERSION=0.1.1
 GITHUB_REPOSITORY=your-github-name/health
 GITHUB_TOKEN=replace-with-your-read-only-token
 GITHUB_BRANCH=
@@ -58,7 +58,7 @@ The supplied service requires `GITHUB_TOKEN` during Compose interpolation. For a
 ```yaml title="compose.secret.yml"
 services:
   connector:
-    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.0
+    image: ghcr.io/willtheorangeguy/dreeve-hadge-connector:0.1.1
     restart: unless-stopped
     init: true
     environment:
